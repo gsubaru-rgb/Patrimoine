@@ -1,0 +1,300 @@
+{
+ "maj": "2026-12-30T14:05:00+00:00",
+ "taux": {
+  "bce": {
+   "v": 2.75,
+   "d": "2026-12-30"
+  },
+  "usd": {
+   "v": 1.0662,
+   "d": "2026-12-29"
+  }
+ },
+ "titres": [
+  {
+   "t": "Soldes du Nouvel An : -55% sur InvestingPro avant les nouvelles sélections IA de janvier",
+   "u": "https://fr.investing.com/news/stock-market-news/soldes-du-nouvel-an--55-sur-investingpro-avant-les-nouvelles-selections-ia-de-janvier-3747848",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Les actions américaines de défense reculent avant l’ouverture après des discussions prometteuses avec Cuba",
+   "u": "https://fr.investing.com/news/stock-market-news/les-actions-americaines-de-defense-reculent-avant-louverture-apres-des-discussions-prometteuses-avec-cuba-3747816",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Pourquoi l’action SharonAI s’envole-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-sharonai-senvoletelle-aujourdhui--93CH-3747810",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Pourquoi l’action Zscaler progresse-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-zscaler-progressetelle-aujourdhui--93CH-3747808",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Pourquoi l’action Okta s’envole-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-okta-senvoletelle-aujourdhui--93CH-3747805",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "L’action Sharon AI s’envole grâce à un financement et un accord de calcul de 920 millions $",
+   "u": "https://fr.investing.com/news/stock-market-news/laction-sharon-ai-senvole-grace-a-un-financement-et-un-accord-de-calcul-de-920-millions--3747798",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Avant-Bourse : les valeurs de cybersécurité bondissent ; Northrop et Roper reculent",
+   "u": "https://fr.investing.com/news/stock-market-news/avantbourse--les-valeurs-de-cybersecurite-bondissent--northrop-et-roper-reculent-3747778",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "4 valeurs de cybersécurité à acheter dans le nouvel âge d’or du secteur",
+   "u": "https://fr.investing.com/news/stock-market-news/4-valeurs-de-cybersecurite-a-acheter-dans-le-nouvel-age-dor-du-secteur-3747779",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "JPMorgan remanie ses notations minières EMEA avec ses meilleurs choix pour 2027",
+   "u": "https://fr.investing.com/news/stock-market-news/jpmorgan-remanie-ses-notations-minieres-emea-avec-ses-meilleurs-choix-pour-2027-3747775",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Les choix phares de Morgan Stanley : Fresenius en hausse, Carl Zeiss sous pression",
+   "u": "https://fr.investing.com/news/stock-market-news/les-choix-phares-de-morgan-stanley--fresenius-en-hausse-carl-zeiss-sous-pression-3747764",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "L’inflation au Portugal ralentit à 3,0% en décembre",
+   "u": "https://fr.investing.com/news/economy-news/linflation-au-portugal-ralentit-a-30-en-decembre-3747745",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Minutes de la Fed, financement de l’IA et cyberattaques - ce qui anime les marchés",
+   "u": "https://fr.investing.com/news/economy-news/minutes-de-la-fed-financement-de-lia-et-cyberattaques--ce-qui-anime-les-marches-3747686",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "La Chine accuse les restrictions américaines sur les puces de menacer Taïwan",
+   "u": "https://fr.investing.com/news/economy-news/la-chine-accuse-les-restrictions-americaines-sur-les-puces-de-menacer-taiwan-3747611",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Rubio a parlé avec le petit-fils de Castro après une frappe américaine sur Cuba",
+   "u": "https://fr.investing.com/news/economy-news/rubio-a-parle-avec-le-petitfils-de-castro-apres-une-frappe-americaine-sur-cuba-3747575",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Trump défend les frappes contre Cuba alors que les négociations se poursuivent",
+   "u": "https://fr.investing.com/news/economy-news/trump-signale-des-progres-dans-les-negociations-avec-cuba-3747571",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Vance rencontre le conseiller sécurité israélien alors que Trump réfléchit à l’Iran",
+   "u": "https://fr.investing.com/news/economy-news/vance-rencontre-le-conseiller-securite-israelien-alors-que-trump-reflechit-a-liran-3747562",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Le rendement des obligations canadiennes à 10 ans monte sous la pression mondiale",
+   "u": "https://fr.investing.com/news/economy-news/le-rendement-des-obligations-canadiennes-a-10-ans-monte-sous-la-pression-mondiale-3747424",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "Le Royaume-Uni refuse de soutenir les frappes militaires américaines sur Cuba",
+   "u": "https://fr.investing.com/news/economy-news/le-royaumeuni-refuse-de-soutenir-les-frappes-militaires-americaines-sur-cuba-93CH-3747205",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "Tensions à Cuba, hausse du pétrole et paris sur les taux de la Fed",
+   "u": "https://fr.investing.com/news/economy-news/tensions-a-cuba-hausse-du-petrole-et-paris-sur-les-taux-de-la-fed-3747065",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "La Finlande achète un système radar anti-drones pour 80 millions €",
+   "u": "https://fr.investing.com/news/economy-news/la-finlande-achete-un-systeme-radar-antidrones-pour-80-millions--3747044",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "Le gaz européen recule vers des plus bas de 4 mois, mais signe sa meilleure année depuis 2021",
+   "u": "https://fr.investing.com/news/commodities-news/le-gaz-europeen-recule-vers-des-plus-bas-de-4-mois-mais-signe-sa-meilleure-annee-depuis-2021-3747784",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "L’or rebondit après deux séances de baisse ; les minutes de la Fed en ligne de mire",
+   "u": "https://fr.investing.com/news/commodities-news/lor-sous-pression-avant-la-publication-des-minutes-de-la-fed-3747567",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Le pétrole poursuit sa baisse sous la pression des stocks américains",
+   "u": "https://fr.investing.com/news/commodities-news/le-petrole-recule-malgre-les-tensions-autour-dhormuz-et-de-liran-3747560",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Le blé Euronext progresse alors que l’euro touche un plus bas de 21 mois face au dollar",
+   "u": "https://fr.investing.com/news/commodities-news/le-ble-euronext-progresse-alors-que-leuro-touche-un-plus-bas-de-21-mois-face-au-dollar-93CH-3747410",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "Les marges de raffinage d’essence en Europe du Nord atteignent un pic de deux semaines à 6,56$/bbl",
+   "u": "https://fr.investing.com/news/commodities-news/les-marges-de-raffinage-dessence-en-europe-du-nord-atteignent-un-pic-de-deux-semaines-a-656bbl-93CH-3747403",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "La faiblesse récente des matières premières est une opportunité d’achat selon Wells Fargo",
+   "u": "https://fr.investing.com/news/commodities-news/la-faiblesse-recente-des-matieres-premieres-est-une-opportunite-dachat-selon-wells-fargo-3747136",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "Les prix du gaz européen divergent, le contrat britannique bondit après les fêtes",
+   "u": "https://fr.investing.com/news/commodities-news/les-prix-du-gaz-europeen-divergent-le-contrat-britannique-bondit-apres-les-fetes-3747101",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "Les prix de l’or chutent sous la pression du dollar et des hausses de taux",
+   "u": "https://fr.investing.com/news/commodities-news/lor-progresse-malgre-les-risques-geopolitiques-mais-les-paris-sur-la-fed-limitent-les-gains-3746964",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "Les prix du pétrole reculent malgré les risques sur le détroit d’Ormuz",
+   "u": "https://fr.investing.com/news/commodities-news/le-petrole-se-stabilise-les-tensions-autour-dormuz-persistent-et-les-negociations-avec-liran-pietinent-3746948",
+   "s": "Investing.com",
+   "d": "2026-12-29"
+  },
+  {
+   "t": "Les prix de l’or reculent sous la pression du dollar et des anticipations de hausse des taux de la Fed",
+   "u": "https://fr.investing.com/news/commodities-news/lor-recule-sous-la-pression-des-anticipations-de-hausse-des-taux-et-du-dollar-3746315",
+   "s": "Investing.com",
+   "d": "2026-12-28"
+  },
+  {
+   "t": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "u": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "s": "BCE",
+   "d": "2026-12-24"
+  },
+  {
+   "t": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "s": "BCE",
+   "d": "2026-12-21"
+  },
+  {
+   "t": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "s": "BCE",
+   "d": "2026-12-21"
+  },
+  {
+   "t": "Philip R. Lane: The December 2026 monetary policy decision",
+   "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "s": "BCE",
+   "d": "2026-12-21"
+  },
+  {
+   "t": "Federal Reserve issues FOMC statement",
+   "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "s": "Fed",
+   "d": "2026-12-09"
+  },
+  {
+   "t": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "s": "Fed",
+   "d": "2026-12-09"
+  }
+ ],
+ "ia": {
+  "resume": "Les marchés restent nerveux en raison de la baisse du pétrole et des attentes sur les taux d'intérêt, mais la tech américaine résiste bien. Tes placements restent fortement influencés par les mouvements du dollar et des banques centrales.",
+  "types": [
+   {
+    "type": "Actions États-Unis",
+    "sens": "favorable",
+    "effet": "Les valeurs de la cybersécurité et de l'intelligence artificielle connaissent de fortes hausses, malgré un repli de la défense.",
+    "titres": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "Actions Europe",
+    "sens": "tendu",
+    "effet": "Les cours connaissent des évolutions contrastées selon les entreprises, sur fond de ralentissement de l'inflation au Portugal.",
+    "titres": [
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "type": "Actions monde",
+    "sens": "tendu",
+    "effet": "Les tensions entre la Chine et les États-Unis au sujet des puces informatiques créent de l'incertitude.",
+    "titres": [
+     12
+    ]
+   },
+   {
+    "type": "Or",
+    "sens": "tendu",
+    "effet": "Le cours de l'or oscille sous la pression de la hausse du dollar et des anticipations de taux d'intérêt.",
+    "titres": [
+     21,
+     27,
+     29
+    ]
+   },
+   {
+    "type": "Matières premières",
+    "sens": "tendu",
+    "effet": "Le pétrole et le gaz reculent sous le poids des stocks américains, malgré des hausses ponctuelles du blé.",
+    "titres": [
+     20,
+     22,
+     23
+    ]
+   },
+   {
+    "type": "Obligations",
+    "sens": "tendu",
+    "effet": "Les rendements obligataires restent sous pression face aux décisions et comptes rendus de la Fed et de la BCE.",
+    "titres": [
+     16,
+     29,
+     33
+    ]
+   },
+   {
+    "type": "Crypto",
+    "sens": "neutre",
+    "effet": "Aucun titre de presse ne mentionne le marché des cryptomonnaies aujourd'hui.",
+    "titres": []
+   }
+  ]
+ }
+}
