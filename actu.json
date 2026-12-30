@@ -1,73 +1,91 @@
 {
- "maj": "2026-12-30T14:05:00+00:00",
+ "maj": "2026-12-30T22:10:38+00:00",
  "taux": {
   "bce": {
    "v": 2.75,
    "d": "2026-12-30"
   },
   "usd": {
-   "v": 1.0662,
-   "d": "2026-12-29"
+   "v": 1.0597,
+   "d": "2026-12-30"
   }
  },
  "titres": [
   {
-   "t": "Soldes du Nouvel An : -55% sur InvestingPro avant les nouvelles sélections IA de janvier",
-   "u": "https://fr.investing.com/news/stock-market-news/soldes-du-nouvel-an--55-sur-investingpro-avant-les-nouvelles-selections-ia-de-janvier-3747848",
+   "t": "Les actions de Cogent Biosciences reculent après un report de l’examen du bezuclastinib par la FDA",
+   "u": "https://fr.investing.com/news/stock-market-news/les-actions-de-cogent-biosciences-reculent-apres-un-report-de-lexamen-du-bezuclastinib-par-la-fda-3748099",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "Les actions américaines de défense reculent avant l’ouverture après des discussions prometteuses avec Cuba",
-   "u": "https://fr.investing.com/news/stock-market-news/les-actions-americaines-de-defense-reculent-avant-louverture-apres-des-discussions-prometteuses-avec-cuba-3747816",
+   "t": "Les tarifs spot du transport routier proches des sommets de fin d’année",
+   "u": "https://fr.investing.com/news/stock-market-news/les-tarifs-spot-du-transport-routier-proches-des-sommets-de-fin-dannee-93CH-3748086",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "Pourquoi l’action SharonAI s’envole-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-sharonai-senvoletelle-aujourdhui--93CH-3747810",
+   "t": "Jefferies : un sentiment plus optimiste à l’approche du Nouvel An",
+   "u": "https://fr.investing.com/news/stock-market-news/jefferies--un-sentiment-plus-optimiste-a-lapproche-du-nouvel-an-93CH-3748084",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "Pourquoi l’action Zscaler progresse-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-zscaler-progressetelle-aujourdhui--93CH-3747808",
+   "t": "Pourquoi l’action Vital Farms est-elle en hausse aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-vital-farms-estelle-en-hausse-aujourdhui--93CH-3748082",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "Pourquoi l’action Okta s’envole-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-okta-senvoletelle-aujourdhui--93CH-3747805",
+   "t": "Un juge américain rejette la réintégration de salariés de Meta",
+   "u": "https://fr.investing.com/news/stock-market-news/un-juge-americain-rejette-la-reintegration-de-salaries-de-meta-3748061",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "L’action Sharon AI s’envole grâce à un financement et un accord de calcul de 920 millions $",
-   "u": "https://fr.investing.com/news/stock-market-news/laction-sharon-ai-senvole-grace-a-un-financement-et-un-accord-de-calcul-de-920-millions--3747798",
+   "t": "Anthropic a déjoué des tentatives de piratage similaires à celles subies par Google",
+   "u": "https://fr.investing.com/news/stock-market-news/anthropic-a-dejoue-des-tentatives-de-piratage-similaires-a-celles-de-google-3748058",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "Avant-Bourse : les valeurs de cybersécurité bondissent ; Northrop et Roper reculent",
-   "u": "https://fr.investing.com/news/stock-market-news/avantbourse--les-valeurs-de-cybersecurite-bondissent--northrop-et-roper-reculent-3747778",
+   "t": "Airbus en passe d’atteindre la fourchette basse de son objectif de livraisons 2026",
+   "u": "https://fr.investing.com/news/stock-market-news/airbus-visera-le-bas-de-sa-fourchette-de-livraisons-en-2026-3748056",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "4 valeurs de cybersécurité à acheter dans le nouvel âge d’or du secteur",
-   "u": "https://fr.investing.com/news/stock-market-news/4-valeurs-de-cybersecurite-a-acheter-dans-le-nouvel-age-dor-du-secteur-3747779",
+   "t": "Pourquoi l’action PBT Land and Minerals s’envole-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-pbt-land-and-minerals-senvoletelle-aujourdhui--93CH-3748047",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "JPMorgan remanie ses notations minières EMEA avec ses meilleurs choix pour 2027",
-   "u": "https://fr.investing.com/news/stock-market-news/jpmorgan-remanie-ses-notations-minieres-emea-avec-ses-meilleurs-choix-pour-2027-3747775",
+   "t": "Les actions Abbott grimpent de 4% après une hausse de 26% du remboursement de Cologuard Plus",
+   "u": "https://fr.investing.com/news/stock-market-news/les-actions-abbott-grimpent-de-4-apres-une-hausse-de-26-du-remboursement-de-cologuard-plus-3748040",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "Les choix phares de Morgan Stanley : Fresenius en hausse, Carl Zeiss sous pression",
-   "u": "https://fr.investing.com/news/stock-market-news/les-choix-phares-de-morgan-stanley--fresenius-en-hausse-carl-zeiss-sous-pression-3747764",
+   "t": "Pourquoi l’action Hawaiian Electric Industries chute à un plus bas sur 52 semaines ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-hawaiian-electric-industries-chute-a-un-plus-bas-sur-52-semaines--93CH-3748035",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Presque tous les membres du FOMC anticipent de nouvelles hausses de taux",
+   "u": "https://fr.investing.com/news/economy-news/presque-tous-les-membres-du-comite-de-politique-monetaire-de-la-fed-anticipent-de-nouvelles-hausses-de-taux-3748064",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Des avions d’American Airlines survolent Cuba après les frappes américaines",
+   "u": "https://fr.investing.com/news/economy-news/des-avions-damerican-airlines-survolent-cuba-pour-la-premiere-fois-3747983",
+   "s": "Investing.com",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "EIA : les stocks de pétrole brut américains augmentent, les réserves d’essence reculent",
+   "u": "https://fr.investing.com/news/economy-news/eia--les-stocks-de-petrole-brut-americains-augmentent-les-reserves-dessence-reculent-3747976",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
@@ -114,31 +132,13 @@
    "d": "2026-12-29"
   },
   {
-   "t": "Le Royaume-Uni refuse de soutenir les frappes militaires américaines sur Cuba",
-   "u": "https://fr.investing.com/news/economy-news/le-royaumeuni-refuse-de-soutenir-les-frappes-militaires-americaines-sur-cuba-93CH-3747205",
-   "s": "Investing.com",
-   "d": "2026-12-29"
-  },
-  {
-   "t": "Tensions à Cuba, hausse du pétrole et paris sur les taux de la Fed",
-   "u": "https://fr.investing.com/news/economy-news/tensions-a-cuba-hausse-du-petrole-et-paris-sur-les-taux-de-la-fed-3747065",
-   "s": "Investing.com",
-   "d": "2026-12-29"
-  },
-  {
-   "t": "La Finlande achète un système radar anti-drones pour 80 millions €",
-   "u": "https://fr.investing.com/news/economy-news/la-finlande-achete-un-systeme-radar-antidrones-pour-80-millions--3747044",
-   "s": "Investing.com",
-   "d": "2026-12-29"
-  },
-  {
    "t": "Le gaz européen recule vers des plus bas de 4 mois, mais signe sa meilleure année depuis 2021",
    "u": "https://fr.investing.com/news/commodities-news/le-gaz-europeen-recule-vers-des-plus-bas-de-4-mois-mais-signe-sa-meilleure-annee-depuis-2021-3747784",
    "s": "Investing.com",
    "d": "2026-12-30"
   },
   {
-   "t": "L’or rebondit après deux séances de baisse ; les minutes de la Fed en ligne de mire",
+   "t": "L’or reste en baisse après que les minutes de la Fed laissent entrevoir de nouvelles hausses",
    "u": "https://fr.investing.com/news/commodities-news/lor-sous-pression-avant-la-publication-des-minutes-de-la-fed-3747567",
    "s": "Investing.com",
    "d": "2026-12-30"
@@ -216,6 +216,12 @@
    "d": "2026-12-21"
   },
   {
+   "t": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "s": "Fed",
+   "d": "2026-12-30"
+  },
+  {
    "t": "Federal Reserve issues FOMC statement",
    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "s": "Fed",
@@ -229,40 +235,36 @@
   }
  ],
  "ia": {
-  "resume": "Les marchés restent nerveux en raison de la baisse du pétrole et des attentes sur les taux d'intérêt, mais la tech américaine résiste bien. Tes placements restent fortement influencés par les mouvements du dollar et des banques centrales.",
+  "resume": "Les marchés sont sous pression en raison des anticipations de hausse des taux de la Fed et de tensions géopolitiques. L'inflation et les stocks influencent également les matières premières et l'or.",
   "types": [
    {
     "type": "Actions États-Unis",
-    "sens": "favorable",
-    "effet": "Les valeurs de la cybersécurité et de l'intelligence artificielle connaissent de fortes hausses, malgré un repli de la défense.",
+    "sens": "tendu",
+    "effet": "Le FOMC envisage de nouvelles hausses de taux et des valeurs comme Meta ou Hawaiian Electric font face à des difficultés.",
     "titres": [
-     1,
-     3,
-     4
+     0,
+     4,
+     9
     ]
    },
    {
     "type": "Actions Europe",
     "sens": "tendu",
-    "effet": "Les cours connaissent des évolutions contrastées selon les entreprises, sur fond de ralentissement de l'inflation au Portugal.",
+    "effet": "Airbus atteint la fourchette basse de ses objectifs de livraisons pour 2026.",
     "titres": [
-     8,
-     9,
-     10
+     6
     ]
    },
    {
     "type": "Actions monde",
-    "sens": "tendu",
-    "effet": "Les tensions entre la Chine et les États-Unis au sujet des puces informatiques créent de l'incertitude.",
-    "titres": [
-     12
-    ]
+    "sens": "neutre",
+    "effet": "Aucun titre ne permet de conclure sur les actions mondiales de manière globale.",
+    "titres": []
    },
    {
     "type": "Or",
     "sens": "tendu",
-    "effet": "Le cours de l'or oscille sous la pression de la hausse du dollar et des anticipations de taux d'intérêt.",
+    "effet": "L'or recule sous la pression du dollar et des anticipations de hausse des taux.",
     "titres": [
      21,
      27,
@@ -272,27 +274,27 @@
    {
     "type": "Matières premières",
     "sens": "tendu",
-    "effet": "Le pétrole et le gaz reculent sous le poids des stocks américains, malgré des hausses ponctuelles du blé.",
+    "effet": "Le pétrole baisse avec la hausse des stocks américains et le gaz européen recule malgré une forte volatilité.",
     "titres": [
+     12,
      20,
-     22,
-     23
+     22
     ]
    },
    {
     "type": "Obligations",
     "sens": "tendu",
-    "effet": "Les rendements obligataires restent sous pression face aux décisions et comptes rendus de la Fed et de la BCE.",
+    "effet": "Les rendements obligataires montent sous la pression mondiale et les perspectives de taux de la Fed.",
     "titres": [
-     16,
-     29,
-     33
+     10,
+     19,
+     29
     ]
    },
    {
     "type": "Crypto",
     "sens": "neutre",
-    "effet": "Aucun titre de presse ne mentionne le marché des cryptomonnaies aujourd'hui.",
+    "effet": "Aucun titre ne mentionne les cryptomonnaies.",
     "titres": []
    }
   ]
