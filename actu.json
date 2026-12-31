@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-30T22:10:38+00:00",
+ "maj": "2026-12-31T13:12:05+00:00",
  "taux": {
   "bce": {
    "v": 2.75,
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "usd": {
    "v": 1.0597,
@@ -12,64 +12,106 @@
  },
  "titres": [
   {
-   "t": "Les actions de Cogent Biosciences reculent après un report de l’examen du bezuclastinib par la FDA",
-   "u": "https://fr.investing.com/news/stock-market-news/les-actions-de-cogent-biosciences-reculent-apres-un-report-de-lexamen-du-bezuclastinib-par-la-fda-3748099",
+   "t": "Les contrats à terme canadiens stables en cette Saint-Sylvestre, couronnant un gain annuel de 11,4%",
+   "u": "https://fr.investing.com/news/stock-market-news/les-contrats-a-terme-canadiens-stables-en-fin-dannee-apres-un-gain-annuel-de-114-3748517",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Les tarifs spot du transport routier proches des sommets de fin d’année",
-   "u": "https://fr.investing.com/news/stock-market-news/les-tarifs-spot-du-transport-routier-proches-des-sommets-de-fin-dannee-93CH-3748086",
+   "t": "Pourquoi l’action Coinbase s’envole-t-elle le réveillon du Nouvel An ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-coinbase-senvoletelle-le-reveillon-du-nouvel-an--93CH-3748503",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Jefferies : un sentiment plus optimiste à l’approche du Nouvel An",
-   "u": "https://fr.investing.com/news/stock-market-news/jefferies--un-sentiment-plus-optimiste-a-lapproche-du-nouvel-an-93CH-3748084",
+   "t": "Pourquoi l’action Strategy est-elle en forte hausse le réveillon ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-strategy-estelle-en-forte-hausse-le-reveillon--93CH-3748502",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Pourquoi l’action Vital Farms est-elle en hausse aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-vital-farms-estelle-en-hausse-aujourdhui--93CH-3748082",
+   "t": "Pourquoi l’action Netflix recule-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-netflix-reculetelle-aujourdhui--93CH-3748497",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Un juge américain rejette la réintégration de salariés de Meta",
-   "u": "https://fr.investing.com/news/stock-market-news/un-juge-americain-rejette-la-reintegration-de-salaries-de-meta-3748061",
+   "t": "Pourquoi l’action MiMedx recule-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-mimedx-reculetelle-aujourdhui--93CH-3748496",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Anthropic a déjoué des tentatives de piratage similaires à celles subies par Google",
-   "u": "https://fr.investing.com/news/stock-market-news/anthropic-a-dejoue-des-tentatives-de-piratage-similaires-a-celles-de-google-3748058",
+   "t": "Pourquoi l’action Caris Life Sciences s’envole-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-caris-life-sciences-senvoletelle-aujourdhui--93CH-3748495",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Airbus en passe d’atteindre la fourchette basse de son objectif de livraisons 2026",
-   "u": "https://fr.investing.com/news/stock-market-news/airbus-visera-le-bas-de-sa-fourchette-de-livraisons-en-2026-3748056",
+   "t": "Avant-Bourse : les minières du cuivre et la cybersécurité brillent lors de la dernière séance de 2026",
+   "u": "https://fr.investing.com/news/stock-market-news/avantbourse--les-mineurs-de-cuivre-et-la-cybersecurite-brillent-en-cette-derniere-seance-de-2026-3748486",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Pourquoi l’action PBT Land and Minerals s’envole-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-pbt-land-and-minerals-senvoletelle-aujourdhui--93CH-3748047",
+   "t": "BMO Capital commente les droits de douane américains sur le cuivre et la hausse des prix",
+   "u": "https://fr.investing.com/news/stock-market-news/bmo-capital-commente-les-droits-de-douane-americains-sur-le-cuivre-et-la-hausse-des-prix-93CH-3748482",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Les actions Abbott grimpent de 4% après une hausse de 26% du remboursement de Cologuard Plus",
-   "u": "https://fr.investing.com/news/stock-market-news/les-actions-abbott-grimpent-de-4-apres-une-hausse-de-26-du-remboursement-de-cologuard-plus-3748040",
+   "t": "L’action Caris Life Sciences bondit après son ajout au S&P SmallCap 600",
+   "u": "https://fr.investing.com/news/stock-market-news/laction-caris-life-sciences-bondit-apres-son-ajout-au-sp-smallcap-600-93CH-3748471",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Pourquoi l’action Hawaiian Electric Industries chute à un plus bas sur 52 semaines ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-hawaiian-electric-industries-chute-a-un-plus-bas-sur-52-semaines--93CH-3748035",
+   "t": "Perspectives de Citi sur les actions américaines en 2027 : macro et micro",
+   "u": "https://fr.investing.com/news/stock-market-news/perspectives-de-citi-sur-les-actions-americaines-en-2027--macro-et-micro-3748445",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
+  },
+  {
+   "t": "Pourquoi TD Cowen voit 2027 débuter avec 10 questions et peu de certitudes",
+   "u": "https://fr.investing.com/news/economy-news/pourquoi-td-cowen-voit-2027-debuter-avec-10-questions-et-peu-de-certitudes-3748506",
+   "s": "Investing.com",
+   "d": "2026-12-31"
+  },
+  {
+   "t": "Morgan Stanley prévoit trois hausses de taux de la Fed en 2027",
+   "u": "https://fr.investing.com/news/economy-news/morgan-stanley-prevoit-trois-hausses-de-taux-de-la-fed-en-2027-3748468",
+   "s": "Investing.com",
+   "d": "2026-12-31"
+  },
+  {
+   "t": "Ton hawkish de la Fed, tensions avec l’Iran et droits de douane sur le cuivre",
+   "u": "https://fr.investing.com/news/economy-news/ton-hawkish-de-la-fed-tensions-avec-liran-et-droits-de-douane-sur-le-cuivre-3748383",
+   "s": "Investing.com",
+   "d": "2026-12-31"
+  },
+  {
+   "t": "La Chine adopte une loi financière pour renforcer la protection des investisseurs",
+   "u": "https://fr.investing.com/news/economy-news/la-chine-adopte-une-loi-financiere-pour-renforcer-la-protection-des-investisseurs-3748377",
+   "s": "Investing.com",
+   "d": "2026-12-31"
+  },
+  {
+   "t": "La Chine condamne une loi américaine excluant ses voitures jusqu’en 2042",
+   "u": "https://fr.investing.com/news/economy-news/trump-signe-une-loi-interdisant-les-voitures-chinoises-aux-etatsunis-3748299",
+   "s": "Investing.com",
+   "d": "2026-12-31"
+  },
+  {
+   "t": "Les États-Unis imposent un tarif de 15% sur le cuivre raffiné importé ; les prix s’envolent",
+   "u": "https://fr.investing.com/news/economy-news/les-etatsunis-imposent-un-tarif-de-15-sur-le-cuivre-raffine-importe--les-prix-senvolent-3748297",
+   "s": "Investing.com",
+   "d": "2026-12-31"
+  },
+  {
+   "t": "Trump envisage de nouvelles frappes contre l’Iran face aux tensions dans le détroit d’Ormuz",
+   "u": "https://fr.investing.com/news/economy-news/trump-envisage-de-nouvelles-frappes-contre-liran-face-aux-tensions-dans-le-detroit-dormuz-3748287",
+   "s": "Investing.com",
+   "d": "2026-12-31"
   },
   {
    "t": "Presque tous les membres du FOMC anticipent de nouvelles hausses de taux",
@@ -90,46 +132,22 @@
    "d": "2026-12-30"
   },
   {
-   "t": "L’inflation au Portugal ralentit à 3,0% en décembre",
-   "u": "https://fr.investing.com/news/economy-news/linflation-au-portugal-ralentit-a-30-en-decembre-3747745",
+   "t": "Le gaz européen bondit sur fond de frappes contre l’Iran, clôturant une hausse annuelle de 130%",
+   "u": "https://fr.investing.com/news/commodities-news/le-gaz-europeen-bondit-sur-fond-de-frappes-contre-liran-cloturant-une-hausse-annuelle-de-130-3748392",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "Minutes de la Fed, financement de l’IA et cyberattaques - ce qui anime les marchés",
-   "u": "https://fr.investing.com/news/economy-news/minutes-de-la-fed-financement-de-lia-et-cyberattaques--ce-qui-anime-les-marches-3747686",
+   "t": "L’or se dirige vers sa 4e perte mensuelle et sa pire année depuis 2013",
+   "u": "https://fr.investing.com/news/commodities-news/lor-se-dirige-vers-sa-4e-perte-mensuelle-sur-fond-de-fed-restrictive-3748280",
    "s": "Investing.com",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
-   "t": "La Chine accuse les restrictions américaines sur les puces de menacer Taïwan",
-   "u": "https://fr.investing.com/news/economy-news/la-chine-accuse-les-restrictions-americaines-sur-les-puces-de-menacer-taiwan-3747611",
+   "t": "Les prix du pétrole bondissent de 4% face aux tensions au Moyen-Orient",
+   "u": "https://fr.investing.com/news/commodities-news/le-petrole-mitige-alors-que-les-stocks-americains-compensent-les-attaques-dans-le-detroit-dormuz-3748271",
    "s": "Investing.com",
-   "d": "2026-12-30"
-  },
-  {
-   "t": "Rubio a parlé avec le petit-fils de Castro après une frappe américaine sur Cuba",
-   "u": "https://fr.investing.com/news/economy-news/rubio-a-parle-avec-le-petitfils-de-castro-apres-une-frappe-americaine-sur-cuba-3747575",
-   "s": "Investing.com",
-   "d": "2026-12-30"
-  },
-  {
-   "t": "Trump défend les frappes contre Cuba alors que les négociations se poursuivent",
-   "u": "https://fr.investing.com/news/economy-news/trump-signale-des-progres-dans-les-negociations-avec-cuba-3747571",
-   "s": "Investing.com",
-   "d": "2026-12-30"
-  },
-  {
-   "t": "Vance rencontre le conseiller sécurité israélien alors que Trump réfléchit à l’Iran",
-   "u": "https://fr.investing.com/news/economy-news/vance-rencontre-le-conseiller-securite-israelien-alors-que-trump-reflechit-a-liran-3747562",
-   "s": "Investing.com",
-   "d": "2026-12-30"
-  },
-  {
-   "t": "Le rendement des obligations canadiennes à 10 ans monte sous la pression mondiale",
-   "u": "https://fr.investing.com/news/economy-news/le-rendement-des-obligations-canadiennes-a-10-ans-monte-sous-la-pression-mondiale-3747424",
-   "s": "Investing.com",
-   "d": "2026-12-29"
+   "d": "2026-12-31"
   },
   {
    "t": "Le gaz européen recule vers des plus bas de 4 mois, mais signe sa meilleure année depuis 2021",
@@ -144,7 +162,7 @@
    "d": "2026-12-30"
   },
   {
-   "t": "Le pétrole poursuit sa baisse sous la pression des stocks américains",
+   "t": "Le pétrole enchaîne cinq séances de baisse après la plus forte hausse des stocks américains depuis août",
    "u": "https://fr.investing.com/news/commodities-news/le-petrole-recule-malgre-les-tensions-autour-dhormuz-et-de-liran-3747560",
    "s": "Investing.com",
    "d": "2026-12-30"
@@ -172,24 +190,6 @@
    "u": "https://fr.investing.com/news/commodities-news/les-prix-du-gaz-europeen-divergent-le-contrat-britannique-bondit-apres-les-fetes-3747101",
    "s": "Investing.com",
    "d": "2026-12-29"
-  },
-  {
-   "t": "Les prix de l’or chutent sous la pression du dollar et des hausses de taux",
-   "u": "https://fr.investing.com/news/commodities-news/lor-progresse-malgre-les-risques-geopolitiques-mais-les-paris-sur-la-fed-limitent-les-gains-3746964",
-   "s": "Investing.com",
-   "d": "2026-12-29"
-  },
-  {
-   "t": "Les prix du pétrole reculent malgré les risques sur le détroit d’Ormuz",
-   "u": "https://fr.investing.com/news/commodities-news/le-petrole-se-stabilise-les-tensions-autour-dormuz-persistent-et-les-negociations-avec-liran-pietinent-3746948",
-   "s": "Investing.com",
-   "d": "2026-12-29"
-  },
-  {
-   "t": "Les prix de l’or reculent sous la pression du dollar et des anticipations de hausse des taux de la Fed",
-   "u": "https://fr.investing.com/news/commodities-news/lor-recule-sous-la-pression-des-anticipations-de-hausse-des-taux-et-du-dollar-3746315",
-   "s": "Investing.com",
-   "d": "2026-12-28"
   },
   {
    "t": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -235,67 +235,66 @@
   }
  ],
  "ia": {
-  "resume": "Les marchés sont sous pression en raison des anticipations de hausse des taux de la Fed et de tensions géopolitiques. L'inflation et les stocks influencent également les matières premières et l'or.",
+  "resume": "En cette fin d'année 2026, les marchés sont secoués par des tensions géopolitiques au Moyen-Orient et des décisions monétaires de la Réserve fédérale américaine. Ces événements influencent directement les prix du pétrole, des métaux et des cryptomonnaies.",
   "types": [
    {
     "type": "Actions États-Unis",
     "sens": "tendu",
-    "effet": "Le FOMC envisage de nouvelles hausses de taux et des valeurs comme Meta ou Hawaiian Electric font face à des difficultés.",
+    "effet": "La Fed adopte un ton plus strict et Morgan Stanley prévoit de nouvelles hausses de taux en 2027.",
     "titres": [
-     0,
-     4,
-     9
+     9,
+     10,
+     11
     ]
    },
    {
     "type": "Actions Europe",
-    "sens": "tendu",
-    "effet": "Airbus atteint la fourchette basse de ses objectifs de livraisons pour 2026.",
-    "titres": [
-     6
-    ]
+    "sens": "neutre",
+    "effet": "Les titres disponibles ne mentionnent pas de tendance précise pour les actions européennes.",
+    "titres": []
    },
    {
     "type": "Actions monde",
     "sens": "neutre",
-    "effet": "Aucun titre ne permet de conclure sur les actions mondiales de manière globale.",
+    "effet": "Aucune information globale sur les actions mondiales n'est fournie dans les actualités.",
     "titres": []
    },
    {
     "type": "Or",
     "sens": "tendu",
-    "effet": "L'or recule sous la pression du dollar et des anticipations de hausse des taux.",
+    "effet": "L'or subit sa quatrième perte mensuelle consécutive et sa pire année depuis 2013.",
     "titres": [
      21,
-     27,
-     29
+     24
     ]
    },
    {
     "type": "Matières premières",
     "sens": "tendu",
-    "effet": "Le pétrole baisse avec la hausse des stocks américains et le gaz européen recule malgré une forte volatilité.",
+    "effet": "Le pétrole et le gaz bondissent fortement en raison des tensions contre l'Iran, tandis que les États-Unis imposent des taxes sur le cuivre.",
     "titres": [
-     12,
-     20,
-     22
+     6,
+     7,
+     12
     ]
    },
    {
     "type": "Obligations",
     "sens": "tendu",
-    "effet": "Les rendements obligataires montent sous la pression mondiale et les perspectives de taux de la Fed.",
+    "effet": "Le ton strict de la Fed et les anticipations de hausse des taux pèsent sur les perspectives obligataires.",
     "titres": [
-     10,
-     19,
-     29
+     11,
+     12,
+     17
     ]
    },
    {
     "type": "Crypto",
-    "sens": "neutre",
-    "effet": "Aucun titre ne mentionne les cryptomonnaies.",
-    "titres": []
+    "sens": "favorable",
+    "effet": "Certaines actions liées aux cryptomonnaies, comme Coinbase, connaissent de fortes hausses en fin d'année.",
+    "titres": [
+     1
+    ]
    }
   ]
  }
