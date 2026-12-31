@@ -1,73 +1,73 @@
 {
- "maj": "2026-12-31T13:12:05+00:00",
+ "maj": "2026-12-31T21:53:32+00:00",
  "taux": {
   "bce": {
    "v": 2.75,
    "d": "2026-12-31"
   },
   "usd": {
-   "v": 1.0597,
-   "d": "2026-12-30"
+   "v": 1.0585,
+   "d": "2026-12-31"
   }
  },
  "titres": [
   {
-   "t": "Les contrats à terme canadiens stables en cette Saint-Sylvestre, couronnant un gain annuel de 11,4%",
-   "u": "https://fr.investing.com/news/stock-market-news/les-contrats-a-terme-canadiens-stables-en-fin-dannee-apres-un-gain-annuel-de-114-3748517",
+   "t": "Le robot Optimus Gen 3 de Tesla joue au foot, mais peut-il travailler ?",
+   "u": "https://fr.investing.com/news/stock-market-news/le-robot-optimus-gen-3-de-tesla-joue-au-foot-mais-peutil-travailler--3748736",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "Pourquoi l’action Coinbase s’envole-t-elle le réveillon du Nouvel An ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-coinbase-senvoletelle-le-reveillon-du-nouvel-an--93CH-3748503",
+   "t": "Nvidia clôture 2026 en baisse de 28%, effaçant 1.300 milliards $ de valeur",
+   "u": "https://fr.investing.com/news/stock-market-news/nvidia-cloture-2026-en-baisse-de-28-effacant-1300-milliards--de-valeur-3748726",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "Pourquoi l’action Strategy est-elle en forte hausse le réveillon ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-strategy-estelle-en-forte-hausse-le-reveillon--93CH-3748502",
+   "t": "La FAA signe un accord technologique avec Air Space Intelligence",
+   "u": "https://fr.investing.com/news/stock-market-news/la-faa-signe-un-accord-technologique-avec-air-space-intelligence-3748708",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "Pourquoi l’action Netflix recule-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-netflix-reculetelle-aujourdhui--93CH-3748497",
+   "t": "Au-delà de Nvidia et Anthropic : 6 actions à surveiller en 2027",
+   "u": "https://fr.investing.com/news/stock-market-news/audela-de-nvidia-et-anthropic--6-actions-a-surveiller-en-2027-3748704",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "Pourquoi l’action MiMedx recule-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-mimedx-reculetelle-aujourdhui--93CH-3748496",
+   "t": "Comment les \"Mag 7\" sont devenus les \"Lag 7\" en 2026",
+   "u": "https://fr.investing.com/news/stock-market-news/comment-les-mag-7-sont-devenus-les-lag-7-en-2026-3748702",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "Pourquoi l’action Caris Life Sciences s’envole-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-caris-life-sciences-senvoletelle-aujourdhui--93CH-3748495",
+   "t": "Pourquoi l’action Datadog chute-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-datadog-chutetelle-aujourdhui--93CH-3748698",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "Avant-Bourse : les minières du cuivre et la cybersécurité brillent lors de la dernière séance de 2026",
-   "u": "https://fr.investing.com/news/stock-market-news/avantbourse--les-mineurs-de-cuivre-et-la-cybersecurite-brillent-en-cette-derniere-seance-de-2026-3748486",
+   "t": "Pourquoi l’action Norwegian Cruise Line chute-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-norwegian-cruise-line-chutetelle-aujourdhui--93CH-3748696",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "BMO Capital commente les droits de douane américains sur le cuivre et la hausse des prix",
-   "u": "https://fr.investing.com/news/stock-market-news/bmo-capital-commente-les-droits-de-douane-americains-sur-le-cuivre-et-la-hausse-des-prix-93CH-3748482",
+   "t": "Pourquoi l’action Royal Caribbean chute-t-elle aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-royal-caribbean-chutetelle-aujourdhui--93CH-3748692",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "L’action Caris Life Sciences bondit après son ajout au S&P SmallCap 600",
-   "u": "https://fr.investing.com/news/stock-market-news/laction-caris-life-sciences-bondit-apres-son-ajout-au-sp-smallcap-600-93CH-3748471",
+   "t": "Le rival de Starlink chez Amazon prend du retard et s’envole sur une fusée SpaceX",
+   "u": "https://fr.investing.com/news/stock-market-news/le-rival-de-starlink-chez-amazon-prend-du-retard-et-senvole-sur-une-fusee-spacex-3748694",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "Perspectives de Citi sur les actions américaines en 2027 : macro et micro",
-   "u": "https://fr.investing.com/news/stock-market-news/perspectives-de-citi-sur-les-actions-americaines-en-2027--macro-et-micro-3748445",
+   "t": "Pourquoi le titre Carnival Corporation chute-t-il aujourd’hui ?",
+   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-le-titre-carnival-corporation-chutetil-aujourdhui--93CH-3748691",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
@@ -144,7 +144,7 @@
    "d": "2026-12-31"
   },
   {
-   "t": "Les prix du pétrole bondissent de 4% face aux tensions au Moyen-Orient",
+   "t": "Les prix du pétrole bondissent de plus de 6% face aux tensions au Moyen-Orient",
    "u": "https://fr.investing.com/news/commodities-news/le-petrole-mitige-alors-que-les-stocks-americains-compensent-les-attaques-dans-le-detroit-dormuz-3748271",
    "s": "Investing.com",
    "d": "2026-12-31"
@@ -235,34 +235,41 @@
   }
  ],
  "ia": {
-  "resume": "En cette fin d'année 2026, les marchés sont secoués par des tensions géopolitiques au Moyen-Orient et des décisions monétaires de la Réserve fédérale américaine. Ces événements influencent directement les prix du pétrole, des métaux et des cryptomonnaies.",
+  "resume": "L'année 2026 se termine sous le signe des tensions géopolitiques au Moyen-Orient et d'une politique monétaire américaine qui s'annonce plus stricte. Ces facteurs influencent fortement les marchés boursiers et les prix de l'énergie.",
   "types": [
    {
     "type": "Actions États-Unis",
     "sens": "tendu",
-    "effet": "La Fed adopte un ton plus strict et Morgan Stanley prévoit de nouvelles hausses de taux en 2027.",
+    "effet": "Les grandes valeurs technologiques ont reculé en 2026 et la Fed envisage de nouvelles hausses de taux en 2027.",
     "titres": [
-     9,
-     10,
+     1,
+     4,
      11
     ]
    },
    {
     "type": "Actions Europe",
     "sens": "neutre",
-    "effet": "Les titres disponibles ne mentionnent pas de tendance précise pour les actions européennes.",
-    "titres": []
+    "effet": "Aucune information directe sur la performance globale des actions européennes n'est fournie, malgré des nouvelles sur le secteur des croisières.",
+    "titres": [
+     6,
+     7,
+     9
+    ]
    },
    {
     "type": "Actions monde",
     "sens": "neutre",
-    "effet": "Aucune information globale sur les actions mondiales n'est fournie dans les actualités.",
-    "titres": []
+    "effet": "Les titres évoquent surtout des marchés ciblés (États-Unis, Chine) sans vision globale consolidée.",
+    "titres": [
+     3,
+     13
+    ]
    },
    {
     "type": "Or",
     "sens": "tendu",
-    "effet": "L'or subit sa quatrième perte mensuelle consécutive et sa pire année depuis 2013.",
+    "effet": "L'or subit sa pire année depuis 2013 et sa quatrième perte mensuelle consécutive.",
     "titres": [
      21,
      24
@@ -271,17 +278,16 @@
    {
     "type": "Matières premières",
     "sens": "tendu",
-    "effet": "Le pétrole et le gaz bondissent fortement en raison des tensions contre l'Iran, tandis que les États-Unis imposent des taxes sur le cuivre.",
+    "effet": "Le pétrole et le gaz naturel bondissent fortement en raison des tensions avec l'Iran au Moyen-Orient.",
     "titres": [
-     6,
-     7,
-     12
+     20,
+     22
     ]
    },
    {
     "type": "Obligations",
     "sens": "tendu",
-    "effet": "Le ton strict de la Fed et les anticipations de hausse des taux pèsent sur les perspectives obligataires.",
+    "effet": "Un ton hawkish de la Fed et des prévisions de hausses de taux pèsent sur le marché obligataire.",
     "titres": [
      11,
      12,
@@ -290,11 +296,9 @@
    },
    {
     "type": "Crypto",
-    "sens": "favorable",
-    "effet": "Certaines actions liées aux cryptomonnaies, comme Coinbase, connaissent de fortes hausses en fin d'année.",
-    "titres": [
-     1
-    ]
+    "sens": "neutre",
+    "effet": "Les titres d'actualité ne mentionnent pas les cryptomonnaies.",
+    "titres": []
    }
   ]
  }
