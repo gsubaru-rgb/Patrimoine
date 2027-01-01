@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-31T21:53:32+00:00",
+ "maj": "2027-01-01T13:43:24+00:00",
  "taux": {
   "bce": {
    "v": 2.75,
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   "usd": {
    "v": 1.0585,
@@ -11,6 +11,48 @@
   }
  },
  "titres": [
+  {
+   "t": "SOLDES DU NOUVEL AN : Les sélections d’actions IA de janvier sont EN LIGNE. Débloquez-les avec 55% de réduction",
+   "u": "https://fr.investing.com/news/stock-market-news/soldes-du-nouvel-an--les-actions-ia-de-janvier-disponibles-a-55-3748891",
+   "s": "Investing.com",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "TotalEnergies va investir 165,82 millions$ supplémentaires dans sa coentreprise avec Adani Green",
+   "u": "https://fr.investing.com/news/stock-market-news/totalenergies-va-investir-16582-millions-supplementaires-dans-sa-coentreprise-avec-adani-green-93CH-3748864",
+   "s": "Investing.com",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "NIO annonce une baisse de 26 % de ses livraisons de véhicules électriques en décembre",
+   "u": "https://fr.investing.com/news/stock-market-news/nio-annonce-une-baisse-de-26--de-ses-livraisons-de-vehicules-electriques-en-decembre-93CH-3748857",
+   "s": "Investing.com",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Les livraisons de XPENG bondissent de 61% en décembre",
+   "u": "https://fr.investing.com/news/stock-market-news/les-livraisons-de-xpeng-bondissent-de-61-en-decembre-93CH-3748856",
+   "s": "Investing.com",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Les livraisons de Li Auto chutent de 6% en décembre",
+   "u": "https://fr.investing.com/news/stock-market-news/les-livraisons-de-li-auto-chutent-de-6-en-decembre-93CH-3748855",
+   "s": "Investing.com",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Anthropic admet que Claude a envoyé des données d’utilisateurs à un tiers",
+   "u": "https://fr.investing.com/news/stock-market-news/anthropic-admet-que-claude-a-envoye-des-donnees-dutilisateurs-a-un-tiers-3748854",
+   "s": "Investing.com",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Les rendements canadiens bondissent, le taux à 2 ans grimpe de 70 pb en 2026",
+   "u": "https://fr.investing.com/news/stock-market-news/les-rendements-canadiens-bondissent-le-taux-a-2-ans-grimpe-de-70-pb-en-2026-3748794",
+   "s": "Investing.com",
+   "d": "2026-12-31"
+  },
   {
    "t": "Le robot Optimus Gen 3 de Tesla joue au foot, mais peut-il travailler ?",
    "u": "https://fr.investing.com/news/stock-market-news/le-robot-optimus-gen-3-de-tesla-joue-au-foot-mais-peutil-travailler--3748736",
@@ -30,44 +72,14 @@
    "d": "2026-12-31"
   },
   {
-   "t": "Au-delà de Nvidia et Anthropic : 6 actions à surveiller en 2027",
-   "u": "https://fr.investing.com/news/stock-market-news/audela-de-nvidia-et-anthropic--6-actions-a-surveiller-en-2027-3748704",
+   "t": "La Chine menace de représailles suite à l’interdiction américaine des véhicules chinois",
+   "u": "https://fr.investing.com/news/economy-news/la-chine-menace-de-represailles-suite-a-linterdiction-americaine-des-vehicules-chinois-3748859",
    "s": "Investing.com",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
-   "t": "Comment les \"Mag 7\" sont devenus les \"Lag 7\" en 2026",
-   "u": "https://fr.investing.com/news/stock-market-news/comment-les-mag-7-sont-devenus-les-lag-7-en-2026-3748702",
-   "s": "Investing.com",
-   "d": "2026-12-31"
-  },
-  {
-   "t": "Pourquoi l’action Datadog chute-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-datadog-chutetelle-aujourdhui--93CH-3748698",
-   "s": "Investing.com",
-   "d": "2026-12-31"
-  },
-  {
-   "t": "Pourquoi l’action Norwegian Cruise Line chute-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-norwegian-cruise-line-chutetelle-aujourdhui--93CH-3748696",
-   "s": "Investing.com",
-   "d": "2026-12-31"
-  },
-  {
-   "t": "Pourquoi l’action Royal Caribbean chute-t-elle aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-royal-caribbean-chutetelle-aujourdhui--93CH-3748692",
-   "s": "Investing.com",
-   "d": "2026-12-31"
-  },
-  {
-   "t": "Le rival de Starlink chez Amazon prend du retard et s’envole sur une fusée SpaceX",
-   "u": "https://fr.investing.com/news/stock-market-news/le-rival-de-starlink-chez-amazon-prend-du-retard-et-senvole-sur-une-fusee-spacex-3748694",
-   "s": "Investing.com",
-   "d": "2026-12-31"
-  },
-  {
-   "t": "Pourquoi le titre Carnival Corporation chute-t-il aujourd’hui ?",
-   "u": "https://fr.investing.com/news/stock-market-news/pourquoi-le-titre-carnival-corporation-chutetil-aujourdhui--93CH-3748691",
+   "t": "Trump impose des droits de douane de 35% sur les voitures canadiennes",
+   "u": "https://fr.investing.com/news/economy-news/trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-3748818",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
@@ -120,25 +132,13 @@
    "d": "2026-12-30"
   },
   {
-   "t": "Des avions d’American Airlines survolent Cuba après les frappes américaines",
-   "u": "https://fr.investing.com/news/economy-news/des-avions-damerican-airlines-survolent-cuba-pour-la-premiere-fois-3747983",
-   "s": "Investing.com",
-   "d": "2026-12-30"
-  },
-  {
-   "t": "EIA : les stocks de pétrole brut américains augmentent, les réserves d’essence reculent",
-   "u": "https://fr.investing.com/news/economy-news/eia--les-stocks-de-petrole-brut-americains-augmentent-les-reserves-dessence-reculent-3747976",
-   "s": "Investing.com",
-   "d": "2026-12-30"
-  },
-  {
    "t": "Le gaz européen bondit sur fond de frappes contre l’Iran, clôturant une hausse annuelle de 130%",
    "u": "https://fr.investing.com/news/commodities-news/le-gaz-europeen-bondit-sur-fond-de-frappes-contre-liran-cloturant-une-hausse-annuelle-de-130-3748392",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
   {
-   "t": "L’or se dirige vers sa 4e perte mensuelle et sa pire année depuis 2013",
+   "t": "L’or enregistre sa pire année depuis 2013, en baisse de 36% par rapport à son record",
    "u": "https://fr.investing.com/news/commodities-news/lor-se-dirige-vers-sa-4e-perte-mensuelle-sur-fond-de-fed-restrictive-3748280",
    "s": "Investing.com",
    "d": "2026-12-31"
@@ -198,24 +198,6 @@
    "d": "2026-12-24"
   },
   {
-   "t": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-   "s": "BCE",
-   "d": "2026-12-21"
-  },
-  {
-   "t": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "u": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-   "s": "BCE",
-   "d": "2026-12-21"
-  },
-  {
-   "t": "Philip R. Lane: The December 2026 monetary policy decision",
-   "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-   "s": "BCE",
-   "d": "2026-12-21"
-  },
-  {
    "t": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
    "s": "Fed",
@@ -235,41 +217,40 @@
   }
  ],
  "ia": {
-  "resume": "L'année 2026 se termine sous le signe des tensions géopolitiques au Moyen-Orient et d'une politique monétaire américaine qui s'annonce plus stricte. Ces facteurs influencent fortement les marchés boursiers et les prix de l'énergie.",
+  "resume": "Si tu détiens des placements, sache que les tensions au Moyen-Orient font grimper le pétrole et le gaz, tandis que la Fed prépare de nouvelles hausses de taux. Cela crée des tensions qui pèsent notamment sur l'or et sur de grandes valeurs technologiques américaines comme Nvidia.",
   "types": [
    {
     "type": "Actions États-Unis",
     "sens": "tendu",
-    "effet": "Les grandes valeurs technologiques ont reculé en 2026 et la Fed envisage de nouvelles hausses de taux en 2027.",
+    "effet": "La chute de Nvidia et la perspective de trois hausses de taux de la Fed pèsent sur le marché américain.",
     "titres": [
-     1,
-     4,
-     11
+     8,
+     13,
+     19
     ]
    },
    {
     "type": "Actions Europe",
     "sens": "neutre",
-    "effet": "Aucune information directe sur la performance globale des actions européennes n'est fournie, malgré des nouvelles sur le secteur des croisières.",
+    "effet": "Les actualités ne donnent pas d'orientation globale nette pour l'ensemble des actions européennes.",
     "titres": [
-     6,
-     7,
-     9
+     1
     ]
    },
    {
     "type": "Actions monde",
-    "sens": "neutre",
-    "effet": "Les titres évoquent surtout des marchés ciblés (États-Unis, Chine) sans vision globale consolidée.",
+    "sens": "tendu",
+    "effet": "Les menaces de représailles et les nouvelles taxes douanières américaines accentuent les incertitudes à l'international.",
     "titres": [
-     3,
-     13
+     10,
+     11,
+     16
     ]
    },
    {
     "type": "Or",
     "sens": "tendu",
-    "effet": "L'or subit sa pire année depuis 2013 et sa quatrième perte mensuelle consécutive.",
+    "effet": "L'or subit sa pire année depuis 2013 et reste sous pression face à la fermeté de la Fed.",
     "titres": [
      21,
      24
@@ -278,8 +259,9 @@
    {
     "type": "Matières premières",
     "sens": "tendu",
-    "effet": "Le pétrole et le gaz naturel bondissent fortement en raison des tensions avec l'Iran au Moyen-Orient.",
+    "effet": "Les prix du pétrole, du gaz et du cuivre s'envolent en raison des tensions géopolitiques et des droits de douane.",
     "titres": [
+     17,
      20,
      22
     ]
@@ -287,17 +269,17 @@
    {
     "type": "Obligations",
     "sens": "tendu",
-    "effet": "Un ton hawkish de la Fed et des prévisions de hausses de taux pèsent sur le marché obligataire.",
+    "effet": "La hausse des rendements canadiens et les anticipations de hausses de taux de la Fed durcissent le marché obligataire.",
     "titres": [
-     11,
-     12,
-     17
+     6,
+     13,
+     19
     ]
    },
    {
     "type": "Crypto",
     "sens": "neutre",
-    "effet": "Les titres d'actualité ne mentionnent pas les cryptomonnaies.",
+    "effet": "Aucun titre de l'actualité ne fournit d'information sur les cryptomonnaies.",
     "titres": []
    }
   ]
