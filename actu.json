@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T13:43:24+00:00",
+ "maj": "2027-01-01T22:18:27+00:00",
  "taux": {
   "bce": {
    "v": 2.75,
@@ -11,6 +11,12 @@
   }
  },
  "titres": [
+  {
+   "t": "Cisco est la meilleure action du Dow en 2026, Nike la pire",
+   "u": "https://fr.investing.com/news/stock-market-news/cisco-est-la-meilleure-action-du-dow-en-2026-nike-la-pire-3748916",
+   "s": "Investing.com",
+   "d": "2027-01-01"
+  },
   {
    "t": "SOLDES DU NOUVEL AN : Les sélections d’actions IA de janvier sont EN LIGNE. Débloquez-les avec 55% de réduction",
    "u": "https://fr.investing.com/news/stock-market-news/soldes-du-nouvel-an--les-actions-ia-de-janvier-disponibles-a-55-3748891",
@@ -42,7 +48,7 @@
    "d": "2027-01-01"
   },
   {
-   "t": "Anthropic admet que Claude a envoyé des données d’utilisateurs à un tiers",
+   "t": "Anthropic admet avoir partagé des données utilisateurs avec un tiers",
    "u": "https://fr.investing.com/news/stock-market-news/anthropic-admet-que-claude-a-envoye-des-donnees-dutilisateurs-a-un-tiers-3748854",
    "s": "Investing.com",
    "d": "2027-01-01"
@@ -54,7 +60,7 @@
    "d": "2026-12-31"
   },
   {
-   "t": "Le robot Optimus Gen 3 de Tesla joue au foot, mais peut-il travailler ?",
+   "t": "Le robot humanoïde Optimus Gen 3 de Tesla peut-il vraiment travailler ?",
    "u": "https://fr.investing.com/news/stock-market-news/le-robot-optimus-gen-3-de-tesla-joue-au-foot-mais-peutil-travailler--3748736",
    "s": "Investing.com",
    "d": "2026-12-31"
@@ -62,12 +68,6 @@
   {
    "t": "Nvidia clôture 2026 en baisse de 28%, effaçant 1.300 milliards $ de valeur",
    "u": "https://fr.investing.com/news/stock-market-news/nvidia-cloture-2026-en-baisse-de-28-effacant-1300-milliards--de-valeur-3748726",
-   "s": "Investing.com",
-   "d": "2026-12-31"
-  },
-  {
-   "t": "La FAA signe un accord technologique avec Air Space Intelligence",
-   "u": "https://fr.investing.com/news/stock-market-news/la-faa-signe-un-accord-technologique-avec-air-space-intelligence-3748708",
    "s": "Investing.com",
    "d": "2026-12-31"
   },
@@ -217,40 +217,40 @@
   }
  ],
  "ia": {
-  "resume": "Si tu détiens des placements, sache que les tensions au Moyen-Orient font grimper le pétrole et le gaz, tandis que la Fed prépare de nouvelles hausses de taux. Cela crée des tensions qui pèsent notamment sur l'or et sur de grandes valeurs technologiques américaines comme Nvidia.",
+  "resume": "La perspective de nouvelles hausses de taux par la Fed et les tensions au Moyen-Orient créent des incertitudes pour tes placements. Certains secteurs comme l'énergie grimpent, tandis que l'or et des géants de la tech sont à la peine.",
   "types": [
    {
     "type": "Actions États-Unis",
     "sens": "tendu",
-    "effet": "La chute de Nvidia et la perspective de trois hausses de taux de la Fed pèsent sur le marché américain.",
+    "effet": "La chute de Nvidia de 28% en 2026 et les anticipations de hausses de taux de la Fed pèsent sur le marché américain.",
     "titres": [
-     8,
-     13,
-     19
+     0,
+     9,
+     13
     ]
    },
    {
     "type": "Actions Europe",
     "sens": "neutre",
-    "effet": "Les actualités ne donnent pas d'orientation globale nette pour l'ensemble des actions européennes.",
+    "effet": "Les actualités ne donnent pas de tendance générale claire pour les actions européennes, en dehors d'initiatives individuelles comme celles de TotalEnergies.",
     "titres": [
-     1
+     2
     ]
    },
    {
     "type": "Actions monde",
     "sens": "tendu",
-    "effet": "Les menaces de représailles et les nouvelles taxes douanières américaines accentuent les incertitudes à l'international.",
+    "effet": "Les menaces de tarifs douaniers et de restrictions commerciales entre les États-Unis, la Chine et le Canada créent des tensions.",
     "titres": [
-     10,
-     11,
-     16
+     3,
+     4,
+     5
     ]
    },
    {
     "type": "Or",
     "sens": "tendu",
-    "effet": "L'or subit sa pire année depuis 2013 et reste sous pression face à la fermeté de la Fed.",
+    "effet": "L'or subit une baisse de 36% par rapport à son record et reste sous pression face à la politique de la Fed.",
     "titres": [
      21,
      24
@@ -259,7 +259,7 @@
    {
     "type": "Matières premières",
     "sens": "tendu",
-    "effet": "Les prix du pétrole, du gaz et du cuivre s'envolent en raison des tensions géopolitiques et des droits de douane.",
+    "effet": "Les prix du pétrole, du gaz et du cuivre montent fortement sous l'effet des tensions au Moyen-Orient et des droits de douane.",
     "titres": [
      17,
      20,
@@ -269,17 +269,17 @@
    {
     "type": "Obligations",
     "sens": "tendu",
-    "effet": "La hausse des rendements canadiens et les anticipations de hausses de taux de la Fed durcissent le marché obligataire.",
+    "effet": "La majorité des membres de la Fed prévoient de nouvelles hausses de taux, ce qui fait grimper les rendements.",
     "titres": [
-     6,
+     7,
      13,
-     19
+     14
     ]
    },
    {
     "type": "Crypto",
     "sens": "neutre",
-    "effet": "Aucun titre de l'actualité ne fournit d'information sur les cryptomonnaies.",
+    "effet": "Les titres ne contiennent aucune information sur les cryptomonnaies.",
     "titres": []
    }
   ]
